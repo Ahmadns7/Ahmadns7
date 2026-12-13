@@ -28,12 +28,16 @@ I'm currently available for freelance projects, and I keep a flexible schedule, 
 
 | Project | What it is |
 |---|---|
-| [MercuReal POS](https://github.com/Ahmadns7/mercureal-pos) | Offline-first point-of-sale PWA for small Nigerian shops — tap-to-sell in naira, stock deduction, receipts, sales dashboard, AI business insights with an on-device fallback, tests and CI |
-| [MercuReal Invoice](https://github.com/Ahmadns7/mercureal-invoice) | Invoicing and expense tracking for freelancers — naira amounts stored safely as kobo, optional 7.5% VAT, print-ready invoices, JSON export/import, dark mode, tests |
-| [MercuReal Store](https://github.com/Ahmadns7/mercureal-store) | Mobile-first e-commerce demo — catalog with search and filters, product pages, cart, checkout, and order history, with tests and CI |
-| [Agent Deck](https://github.com/Ahmadns7/agent-deck) | Chat interface for multiple LLM providers — OpenAI-compatible endpoints and Anthropic, streaming responses, provider switching, local API-key storage, per-response stats |
-| [MercuReal Data Guard](https://github.com/Ahmadns7/mercureal-data-guard) | Offline Android app that tracks mobile-data usage, estimates cost in naira, and warns before bundles expire — no analytics, no account |
-| [NaNa Assistant](https://github.com/Ahmadns7/nana-assistant) | Private voice assistant for Android that works without a connection, built on on-device speech and language models |
+| [Startup Landing Page Kit](https://github.com/Ahmadns7/startup-landing-kit) | Complete SaaS landing page — hero with email capture, animated dashboard, pricing toggle, testimonials, FAQ, dark mode |
+| [WhatsApp Business Assistant](https://github.com/Ahmadns7/whatsapp-business-assistant) | Chat assistant for small businesses — catalog, plain-language ordering, cart, and WhatsApp checkout handoff |
+| [Appointment Booking](https://github.com/Ahmadns7/appointment-booking) | Booking flow for clinics and salons — services, staff, time slots, confirmation, and my-bookings |
+| [MercuReal POS](https://github.com/Ahmadns7/mercureal-pos) | Offline-first point-of-sale PWA for small Nigerian shops — tap-to-sell in naira, stock, receipts, AI business insights, tests and CI |
+| [AI Document Summarizer](https://github.com/Ahmadns7/ai-document-summarizer) | In-browser summarizer — summary, key points, action items, and keywords, with no backend and no uploads |
+| [Real Estate Listings](https://github.com/Ahmadns7/real-estate-listings) | Property site for Nigeria — search, filters, saved homes, mortgage calculator, WhatsApp agent enquiries |
+| [Restaurant QR Menu](https://github.com/Ahmadns7/restaurant-qr-menu) | QR menu and table ordering — browse, cart, table number, kitchen notes, WhatsApp order handoff |
+| [MercuReal Invoice](https://github.com/Ahmadns7/mercureal-invoice) | Invoicing and expense tracking for freelancers in naira, with VAT and print-ready invoices |
+| [Agent Deck](https://github.com/Ahmadns7/agent-deck) | Chat interface for multiple LLM providers — streaming responses, provider switching, per-response stats |
+| [NaNa Assistant](https://github.com/Ahmadns7/nana-assistant) | Private voice assistant for Android that works without a connection, on on-device speech and language models |
 
 ## How I work
 
