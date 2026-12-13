@@ -1,69 +1,66 @@
+![Ahmad Nasir Sadiq — MercuReal Tech Solutions](banner.svg)
+
 # Ahmad Nasir Sadiq
 
-**Web Developer · AI Builder · Automation & Cloud**
+Web developer and AI builder. Founder of **MercuReal Tech Solutions**, based in Kano, Nigeria, working remotely with clients anywhere.
 
-I build practical software across web, mobile, AI, automation, and cloud infrastructure. My work combines product development with hands-on experimentation in developer tools, agents, and modern application architecture.
+[Website](https://mercurealtechsolutions.gt.tc) · [Email](mailto:sadiqahmadnasir7@gmail.com) · [WhatsApp](https://wa.me/2347083947529)
 
-**MercuReal Tech Solutions** is my technology brand, focused on building useful digital products and business software.
+## About
 
-[Portfolio](https://mercurealahmad.qzz.io) · [GitHub](https://github.com/Ahmadns7)
+I build practical software for small businesses and startups: websites and landing pages that explain a product clearly, business tools like point-of-sale and invoicing systems, and AI applications that run offline or on modest hardware — because that's the reality for many of the people I build for.
 
----
+Most of my work is React and TypeScript on the web, Kotlin on Android, and Node.js or Go on the backend. I care about software that keeps working when the connection doesn't, loads fast on cheap phones, and is simple enough that a shop owner can use it without training.
 
-## What I Build
+I'm currently available for freelance projects, and I keep a flexible schedule, agreeing overlap hours with each client.
 
-- **Web applications** — React, TypeScript, Vite, Tailwind CSS, Node.js
-- **Mobile applications** — Android and cross-platform application development
-- **AI systems** — AI assistants, generative AI, agents, and model integrations
-- **Automation** — developer workflows, APIs, bots, and productivity tools
-- **Cloud & DevOps** — Linux, Docker, VPS deployment, GitHub, and CI/CD
-- **Interactive experiences** — 3D interfaces and modern product websites
+![What I build — web, AI, mobile, cloud, and automation orbiting MercuReal](orbit.svg)
 
-## Selected Projects
+## What I do
 
-| Project | Focus |
+- **Websites & landing pages** — React, TypeScript, Vite, Tailwind CSS, Three.js for interactive 3D, and WordPress when a client needs to edit content themselves.
+- **Web applications** — dashboards, POS systems, invoicing, e-commerce, and management tools, usually offline-first with local storage and sync.
+- **AI systems** — voice assistants, LLM integrations, agents, and automation, including models that run entirely on-device with whisper.cpp and llama.cpp.
+- **Mobile** — Android apps in Kotlin, designed offline-first for low-connectivity environments.
+- **Cloud & DevOps** — Linux servers, Docker, VPS deployment, and GitHub Actions for tests and CI.
+
+## Selected projects
+
+| Project | What it is |
 |---|---|
-| **MercuReal Tech Solutions** | Technology-solutions company website and digital platform |
-| **MercuReal Chat** | Full-stack social application using React, TypeScript, Go, and SQLite |
-| **MercuReal Assistant** | AI assistant experimentation and automation |
-| **MercuReal Voice** | Voice-focused AI application development |
-| **MercuReal POS** | Point-of-sale software and Android companion application |
-| **StreamlineEDU** | Education-focused application platform |
-| **Social Media Web App** | Social networking application development |
-| **Generative AI for Beginners** | Generative AI learning and experimentation |
+| [MercuReal POS](https://github.com/Ahmadns7/mercureal-pos) | Offline-first point-of-sale PWA for small Nigerian shops — tap-to-sell in naira, stock deduction, receipts, sales dashboard, AI business insights with an on-device fallback, tests and CI |
+| [MercuReal Invoice](https://github.com/Ahmadns7/mercureal-invoice) | Invoicing and expense tracking for freelancers — naira amounts stored safely as kobo, optional 7.5% VAT, print-ready invoices, JSON export/import, dark mode, tests |
+| [MercuReal Store](https://github.com/Ahmadns7/mercureal-store) | Mobile-first e-commerce demo — catalog with search and filters, product pages, cart, checkout, and order history, with tests and CI |
+| [Agent Deck](https://github.com/Ahmadns7/agent-deck) | Chat interface for multiple LLM providers — OpenAI-compatible endpoints and Anthropic, streaming responses, provider switching, local API-key storage, per-response stats |
+| [MercuReal Data Guard](https://github.com/Ahmadns7/mercureal-data-guard) | Offline Android app that tracks mobile-data usage, estimates cost in naira, and warns before bundles expire — no analytics, no account |
+| [NaNa Assistant](https://github.com/Ahmadns7/nana-assistant) | Private voice assistant for Android that works without a connection, built on on-device speech and language models |
 
-## Technology
+## How I work
 
-```text
-Frontend       React · TypeScript · JavaScript · Vite · Tailwind CSS · Three.js
-Backend        Go · Node.js · REST APIs · SQLite
-AI             Generative AI · AI Agents · LLM APIs · Voice AI
-Mobile         Android · Mobile UI · Application tooling
-Infrastructure Linux · Docker · VPS · GitHub Actions · Cloud deployment
-Tools          Git · GitHub · VS Code · Termux
-```
+1. **Understand first** — what the business actually needs, who uses it, and what devices and connection they have.
+2. **Build small, ship early** — a working version in front of real users beats a perfect plan.
+3. **Test what matters** — unit tests and CI on the parts where money or data is involved.
+4. **Keep it maintainable** — plain, documented code the next developer can pick up.
 
-## Engineering Focus
+## Tools
 
-I am particularly interested in:
-
-- AI-powered developer tools
-- Agentic workflows and automation
-- Full-stack product engineering
-- Cloud-native deployment
-- Developer experience and tooling
-- Applied AI for real-world products
-
-## Current Direction
-
-Building a stronger portfolio of production-oriented software under the **MercuReal** brand, with emphasis on AI, automation, web applications, and cloud infrastructure.
+![React](https://img.shields.io/badge/React-10233d?style=flat&logo=react&logoColor=61dafb)
+![TypeScript](https://img.shields.io/badge/TypeScript-10233d?style=flat&logo=typescript&logoColor=3178c6)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-10233d?style=flat&logo=tailwindcss&logoColor=38bdf8)
+![Three.js](https://img.shields.io/badge/Three.js-10233d?style=flat&logo=threedotjs&logoColor=ffffff)
+![WordPress](https://img.shields.io/badge/WordPress-10233d?style=flat&logo=wordpress&logoColor=ffffff)
+![Node.js](https://img.shields.io/badge/Node.js-10233d?style=flat&logo=nodedotjs&logoColor=5fa04e)
+![Go](https://img.shields.io/badge/Go-10233d?style=flat&logo=go&logoColor=00add8)
+![Python](https://img.shields.io/badge/Python-10233d?style=flat&logo=python&logoColor=ffde57)
+![Kotlin](https://img.shields.io/badge/Kotlin-10233d?style=flat&logo=kotlin&logoColor=7f52ff)
+![Firebase](https://img.shields.io/badge/Firebase-10233d?style=flat&logo=firebase&logoColor=ffca28)
+![Docker](https://img.shields.io/badge/Docker-10233d?style=flat&logo=docker&logoColor=2496ed)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-10233d?style=flat&logo=githubactions&logoColor=2088ff)
 
 ## Contact
 
-**MercuReal Tech Solutions**  
-Portfolio: https://mercurealahmad.qzz.io  
-GitHub: https://github.com/Ahmadns7
-
----
+Email: **sadiqahmadnasir7@gmail.com**
+WhatsApp: [+234 708 394 7529](https://wa.me/2347083947529)
+Website: [mercurealtechsolutions.gt.tc](https://mercurealtechsolutions.gt.tc)
 
 > Build. Automate. Iterate.
